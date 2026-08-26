@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* Dark mode variant */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Token Khai báo theo @theme của Tailwind v4 */
+@theme {
+  --color-brand-600: #10B981;
+  --color-brand-700: #059669;
+  --color-accent-500: #F59E0B;
+  --color-ink: #0F172A;
+  --color-muted: #475569;
+  --color-surface: #FFFFFF;
+  --color-line: #E2E8F0;
+  
+  --font-display: "Lexend", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  
+  --radius-card: 1rem;
+}
+
+/* Reusable Components Classes */
+.section-container {
+  @apply mx-auto w-full max-w-6xl px-5 py-20 lg:py-28;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2;
+}
+
+.btn-primary {
+  @apply bg-brand-600 text-white hover:bg-brand-700 focus:ring-brand-600;
+}
+
+.btn-secondary {
+  @apply border border-line bg-surface text-ink hover:bg-slate-50 focus:ring-slate-400;
+}
